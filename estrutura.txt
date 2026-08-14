@@ -1,0 +1,10 @@
+laboratorio-qualidade/
+│
+├── src/
+│   └── controle_academico.js
+│
+├── tests/
+│   └── controle_academico.test.js
+│
+├── package.json
+└── README.md
